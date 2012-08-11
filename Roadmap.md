@@ -1,7 +1,7 @@
 ## Version 1.0.0:
 * Great documentation
 * Comprehensive tests
-* Works on nearly all rails projects with no hacks (except maybe Zendesk...)
+* Works on nearly all rails projects with no hacks
 * bulletproof dependency monitoring
 * Sane configuration DSL
 * Minimize importance of `zeus init` even further
