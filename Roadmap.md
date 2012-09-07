@@ -3,7 +3,7 @@
 * Comprehensive tests
 * Works on nearly all rails projects with no hacks
 * On-demand loading for rarely-used / frequently-changing commands (eg. production server)
-* Kicker/guard-like feature for autotesting (maybe pushed to post-1.0.0)
+* Kicker/guard-like feature for autotesting (maybe?)
 
 ## Version 2.0.0
 * Explicit support for other languages. Python is a strong candidate.
