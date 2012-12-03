@@ -3,6 +3,8 @@ If you have used spork in the past, or need to run certain tasks after forking s
 Zeus will eventually have a better mechanism to accomplish this.
 
 ```ruby
+# test/test_helper.rb
+
 prefork = lambda {
   # ...
 }
