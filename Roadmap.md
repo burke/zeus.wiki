@@ -1,4 +1,5 @@
 ## Version 1.0.0 TODO
+* Stable :/
 * Great documentation
 * Comprehensive tests
 * Works on nearly all rails projects with no hacks
