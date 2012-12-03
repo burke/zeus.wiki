@@ -1,5 +1,7 @@
 If you have used spork in the past, or need to run certain tasks after forking specifically in your test environment, this pattern will be of use to you.
 
+Zeus will eventually have a better mechanism to accomplish this.
+
 ```ruby
 prefork = lambda {
   # ...
