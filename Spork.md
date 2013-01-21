@@ -1,4 +1,6 @@
-If you have used spork in the past, or need to run certain tasks after forking specifically in your test environment, this pattern will be of use to you.
+If your `test_helper.rb` or `spec_helper.rb` has `require 'rails/autorun'`, that's probably there for Spork. When using Zeus, remove that to avoid #180.
+
+If you need to run certain tasks after forking specifically in your test environment, as Spork supported, this pattern will be of use to you.
 
 Zeus will eventually have a better mechanism to accomplish this.
 
