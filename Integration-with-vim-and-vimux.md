@@ -1,0 +1,1 @@
+With [vimux-zeus](https://github.com/jingweno/vimux-zeus), you are able to run `zeus` commands in a [tmux](http://tmux.sourceforge.net/) session from vim. Details usage is available in the [README](https://github.com/jingweno/vimux-zeus/blob/master/README.md).
