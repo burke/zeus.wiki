@@ -1,5 +1,5 @@
 ## Spinach
-(copied from #114)
+(copied from [#114](https://github.com/burke/zeus/issues/114))
 
     require 'zeus/rails'
 
