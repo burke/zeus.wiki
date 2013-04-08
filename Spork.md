@@ -5,7 +5,7 @@ If you need to run certain tasks after forking specifically in your test environ
 Zeus will eventually have a better mechanism to accomplish this.
 
 ```ruby
-# test/test_helper.rb
+# spec/spec_helper.rb
 
 prefork = lambda {
   # ...
