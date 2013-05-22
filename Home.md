@@ -6,4 +6,4 @@
 
 [Integration with vim and vimux](https://github.com/burke/zeus/wiki/Integration-with-vim-and-vimux)
 
-[Auto-completion for oh-my-zsh](https://github.com/johnjohndoe/oh-my-zsh/commit/d537193f262d277158f01bd319bfe76d154b751d)
+[Auto-completion for oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh/tree/master/plugins/zeus)
