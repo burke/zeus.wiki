@@ -15,3 +15,6 @@ Or export it inside the shell
     $ zeus start
     $ zeus server
 
+## NFS shared folders
+
+Alternatively, you can use [NFS synced folders](http://docs.vagrantup.com/v2/synced-folders/nfs.html), but this only works on OS X and Linux.
