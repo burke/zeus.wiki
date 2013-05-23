@@ -7,3 +7,5 @@
 [Integration with vim and vimux](https://github.com/burke/zeus/wiki/Integration-with-vim-and-vimux)
 
 [Auto-completion for oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh/tree/master/plugins/zeus)
+
+[Using with vagrant](https://github.com/burke/zeus/wiki/Using-with-vagrant)
