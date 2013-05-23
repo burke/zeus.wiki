@@ -6,6 +6,12 @@ gem 'factory_girl_rails', require: false
 ```ruby
 # ./spec/spec_helper.rb
 require 'factory_girl'
+
+def zeus_running?
+  File.exists? '.zeus.sock'
+end
+
+FactoryGirl.find_definitions unless zeus_running?
 ```
 
 ```ruby
