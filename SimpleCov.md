@@ -26,7 +26,8 @@ require 'zeus/rails'
 class CustomPlan < Zeus::Rails
   def test
     require 'simplecov'
-    SimpleCov.start
+    SimpleCov.start 
+    # SimpleCov.start 'rails' if using RoR
 
     # require all ruby files
     Dir["#{Rails.root}/app/**/*.rb"].each { |f| load f }
@@ -59,4 +60,3 @@ end
 * https://gist.github.com/ao140505/4982244
 * https://github.com/colszowka/simplecov/issues/42
 * http://www.ruby-doc.org/stdlib-1.9.3/libdoc/coverage/rdoc/Coverage.html
-
