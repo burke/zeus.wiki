@@ -1,4 +1,4 @@
-Getting zeus to work with SimpleCov is  bit of a pain. If you really want it though, this page tells you one way to get them to play better together. 
+Getting zeus to work with SimpleCov is a bit of a pain. If you really want it though, this page tells you one way to get them to play better together. 
 
 SimpleCov hinges upon two things that do not work well with zeus: 
 
