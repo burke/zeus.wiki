@@ -1,4 +1,4 @@
-If your `test_helper.rb` or `spec_helper.rb` has `require 'rails/autorun'`, that's probably there for Spork. When using Zeus, remove that to [prevent running specs twice](https://github.com/burke/zeus/issues/180). ([More on moving from Spork](http://robots.thoughtbot.com/post/40193452558/improving-rails-boot-time-with-zeus)).
+If your `test_helper.rb` or `spec_helper.rb` has `require 'rspec/autorun'`, that's probably there for Spork. When using Zeus, remove that to [prevent running specs twice](https://github.com/burke/zeus/issues/180). ([More on moving from Spork](http://robots.thoughtbot.com/post/40193452558/improving-rails-boot-time-with-zeus)).
 
 If you need to run certain tasks after forking specifically in your test environment, as Spork supported, this pattern will be of use to you.
 
