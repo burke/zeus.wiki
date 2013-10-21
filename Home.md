@@ -8,6 +8,8 @@
 
 [Auto-completion for oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh/tree/master/plugins/zeus)
 
+[A lot more auto-completion for oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh/pull/2058)
+
 [Using with vagrant](https://github.com/burke/zeus/wiki/Using-with-vagrant)
 
 [Reload FactoryGirl factories](https://github.com/burke/zeus/wiki/Reload-FactoryGirl-factories)
