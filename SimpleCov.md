@@ -17,7 +17,7 @@ Here are the steps and code to get this working:
 2. Modify custom_plan.rb and spec_helper.rb as below
 3. Restart zeus
 4. Run your specs with zeus (`zeus rspec spec`)
-5. **\$** profit
+5. **$** profit
 
 **custom_plan.rb:**
 ```ruby
