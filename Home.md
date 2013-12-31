@@ -15,3 +15,5 @@
 [Reload FactoryGirl factories](https://github.com/burke/zeus/wiki/Reload-FactoryGirl-factories)
 
 [Reload RSpec support files](https://github.com/burke/zeus/wiki/Reload-RSpec-support-files)
+
+[Support for Sidekiq](https://gist.github.com/tmaier/8195058)
