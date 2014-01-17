@@ -17,3 +17,5 @@
 [Reload RSpec support files](https://github.com/burke/zeus/wiki/Reload-RSpec-support-files)
 
 [Support for Sidekiq](https://gist.github.com/tmaier/8195058)
+
+[Create custom server configuration](https://github.com/burke/zeus/wiki/Create-custom-server-configuration-%28example-with-thin-server-with-ssl-in-development-mode%29)
