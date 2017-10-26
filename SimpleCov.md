@@ -5,7 +5,7 @@ SimpleCov hinges upon two things that do not work well with zeus:
 1. SimpleCov needs to start and exit within the same process.
 2. `SimpleCov.start` needs to start before you load your application code (files are tracked once they are required).
 
-**NOTE:** This page discusses a solution for rspec, but test unit should work about the same.
+**NOTE:** This page discusses a solution for rspec, but test unit should work about the same. [Minitest solution](#minitest)
 
 ## Solution
 
@@ -60,3 +60,15 @@ end
 * https://gist.github.com/ao140505/4982244
 * https://github.com/colszowka/simplecov/issues/42
 * http://www.ruby-doc.org/stdlib-1.9.3/libdoc/coverage/rdoc/Coverage.html
+
+
+## Minitest
+Overwrite simplecov at_exit method and do result.format! with after_run. 
+```Ruby
+SimpleCov.at_exit {}
+
+Minitest.after_run do
+   SimpleCov.result.format!
+   ActiveRecord::Base.connection_pool.disconnect! if defined?(ActiveRecord)
+end
+```
